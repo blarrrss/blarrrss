@@ -71,4 +71,8 @@ func main() {
   <a href="https://t.me/ravvks">
     <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
+  &nbsp;
+  <a href="https://github.com/blarrrss/resume/blob/main/resume_go.pdf">
+    <img src="https://img.shields.io/badge/Resume-PDF-EC1C24?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
+  </a>
 </p>
